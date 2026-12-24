@@ -1,0 +1,1 @@
+import ListingForm from "@/components/ListingForm";export default function ListProperty(){return <main className="wrap section"><div className="eyebrow">Advertise a rental</div><h1>Submit your property</h1><p className="muted">Provide accurate details. New listings are reviewed before they become public.</p><div className="form-card"><ListingForm/></div></main>}

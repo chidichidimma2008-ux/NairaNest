@@ -1,0 +1,1 @@
+import AuthForm from "@/components/AuthForm";export default function Register(){return <main className="wrap"><div className="auth-card"><div className="eyebrow">Get started</div><h1>Create your account</h1><p className="muted">Join as a renter, landlord, agent or property manager.</p><AuthForm mode="register"/></div></main>}

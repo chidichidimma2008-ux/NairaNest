@@ -1,0 +1,1 @@
+import AuthForm from "@/components/AuthForm";export default function Login(){return <main className="wrap"><div className="auth-card"><div className="eyebrow">Welcome back</div><h1>Log in</h1><p className="muted">Access your saved homes, enquiries and listings.</p><AuthForm mode="login"/></div></main>}
